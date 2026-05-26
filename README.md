@@ -2,6 +2,10 @@
 
 A lightweight, accessible, and highly customizable React Tooltip component. It provides contextual information when a user hovers over or focuses on an element.
 
+## Live Demo
+
+**Check out the live version of this project here:** [avicious.github.io/custom-tooltip/](https://avicious.github.io/custom-tooltip/)
+
 ## Features
 
 - **Fully Accessible:** Includes keyboard support (`onFocus` / `onBlur`) and proper ARIA attributes (`role="tooltip"`, `aria-describedby`, `aria-hidden`) for screen readers.
